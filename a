@@ -1,0 +1,6 @@
+name = "Gabriel"
+entrada input("escreva o nome: ")
+while true:
+if entrada == name print("nome correto")
+break
+else: print("nome errado")
